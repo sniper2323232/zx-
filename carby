@@ -1,0 +1,30 @@
+CARBY - تطبيق وجباتي
+====================
+
+اسم التطبيق: كاربي (Carby)
+الاسم الكامل: تطبيق كاربي للوجبات
+الاسم المختصر: كاربي
+Package Name: com.carby.wajabati
+Version: 1.0.0
+Theme Color: #6c5ce7
+Background Color: #f7f8ff
+
+ملفات PWA الأساسية:
+- manifest.json
+- sw.js
+- icon-192.png
+- icon-512.png
+
+URLs:
+- Start URL: /client_dashboard.php
+- Login URL: /login.php
+- Public Packages: /packages_public.php
+
+المطور: Carby Team
+السنة: 2025
+الترخيص: ISC
+
+للتواصل:
+- Website: https://yoursite.com
+- Support: support@carby.com
+

@@ -1,0 +1,67 @@
+[31-Dec-2025 20:34:10 UTC] chef_dashboard hit - PHP 8.2.28 - 2025-12-31 20:34:10
+[31-Dec-2025 20:34:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(193): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 193
+[31-Dec-2025 20:34:10 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(193): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+[31-Dec-2025 20:34:13 UTC] chef_dashboard hit - PHP 8.2.28 - 2025-12-31 20:34:13
+[31-Dec-2025 20:34:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(193): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 193
+[31-Dec-2025 20:34:13 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(193): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:193
+[31-Dec-2025 20:40:03 UTC] chef_dashboard hit - PHP 8.2.28 - 2025-12-31 20:40:03
+[31-Dec-2025 20:40:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(202): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 202
+[31-Dec-2025 20:40:03 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(202): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+[31-Dec-2025 20:40:09 UTC] chef_dashboard hit - PHP 8.2.28 - 2025-12-31 20:40:09
+[31-Dec-2025 20:40:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(202): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 202
+[31-Dec-2025 20:40:09 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(202): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:202
+[31-Dec-2025 20:45:15 UTC] FETCH ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE'
+[31-Dec-2025 20:45:15 UTC] AJAX(notifications_list) ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE'
+[31-Dec-2025 20:45:35 UTC] AJAX(notifications_list) ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE'
+[31-Dec-2025 20:55:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:242
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(242): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 242
+[31-Dec-2025 20:55:09 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:242
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(242): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:242
+[31-Dec-2025 21:02:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:226
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(226): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php on line 226
+[31-Dec-2025 21:02:37 UTC] FATAL: Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'WHERE' in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:226
+Stack trace:
+#0 /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php(226): PDOStatement->execute()
+#1 {main}
+  thrown in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/chef_dashboard.php:226

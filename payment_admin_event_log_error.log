@@ -1,0 +1,2 @@
+[02-Jan-2026 01:17:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/auth_admin.php on line 3
+[02-Jan-2026 01:17:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/u132225456/domains/carby.najd-almotatorh.com/public_html/auth_admin.php on line 3
